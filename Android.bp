@@ -1,0 +1,11 @@
+// Prebuilt APK, downloaded by fetch_apk.sh from the release pinned in APK_RELEASE.
+// The Gradle project next to this file is the source of that APK; Soong ignores it.
+android_app_import {
+    name: "AsiksTts",
+    apk: "AsiksTts.apk",
+    certificate: "platform",
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}

@@ -1,0 +1,31 @@
+ASiKS TTS engine
+Copyright 2026 ASiKS-Engineering
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product bundles the following third-party components. They are not stored in this
+repository; fetch_assets.sh downloads them into the build.
+
+sherpa-onnx v1.12.40 (libsherpa-onnx-jni.so, app/src/main/java/com/k2fsa/sherpa/onnx/Tts.kt)
+  https://github.com/k2-fsa/sherpa-onnx
+  Apache License 2.0
+
+ONNX Runtime (libonnxruntime.so, shipped with sherpa-onnx)
+  https://github.com/microsoft/onnxruntime
+  MIT License
+
+espeak-ng data (assets/espeak-ng-data, phonemization)
+  https://github.com/espeak-ng/espeak-ng
+  GNU General Public License v3.0 or later
+  The data files are used unmodified; their source is available at the URL above.
+
+Piper voice "de_DE-kerstin-low" (assets/voices/kerstin)
+  https://huggingface.co/rhasspy/piper-voices
+  Dataset (https://github.com/rhasspy/dataset-voice-kerstin): CC0 1.0
+  Voice model repository: MIT License
+
+Piper voice "de_DE-thorsten-medium" (assets/voices/thorsten)
+  https://huggingface.co/rhasspy/piper-voices
+  Dataset by Thorsten Müller (https://github.com/thorstenMueller/Thorsten-Voice): CC0 1.0
+  Voice model repository: MIT License
+
+The model card of each voice is included in the APK next to the model (MODEL_CARD).
